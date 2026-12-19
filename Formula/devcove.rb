@@ -7,16 +7,16 @@ class Devcove < Formula
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/hailong289/devcove/releases/download/v26.0.0/devcove-aarch64-apple-darwin.tar.gz"
-    sha256 "88fab1d969e0df727a4f0865382809e36514e3f24fed58853cf5ef7cba5da5b4"
+    sha256 "b4506c890bc11f4423ab0b9613be33747ebf0f8291ff1b3b316007650c04a701"
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/hailong289/devcove/releases/download/v26.0.0/devcove-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "51df49d74ab2a1da9c88c8a78dfe5a0ed34bf691f38536a6ccd08e2cb3525ee8"
+      sha256 "5a626ede0ea8e197ad10f966eb1ae951e7ab30b25ebeaf4948f9f19d0828495e"
     else
       url "https://github.com/hailong289/devcove/releases/download/v26.0.0/devcove-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b4fb85328dd2e43a3ed90e1defeaff58c6f4deb0aef4505b283667aae8952c61"
+      sha256 "1e5f2e8aaaf7aedfd1abf1d30d61772cd1ce7f54ec1c8eda2c2f269f653877ee"
     end
   end
 
