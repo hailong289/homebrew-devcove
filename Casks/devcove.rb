@@ -1,6 +1,6 @@
 cask "devcove" do
   version "26.0.0"
-  sha256 "a47b1e754eb102cfd551e46376f123ccf76f07af1a4c662a8e047f4d39830e8b"
+  sha256 "200a52f6f3ad980bb15015f1ccf101d26b7823c30d6899dd57d1a3cb5e0c6a4a"
 
   url "https://github.com/hailong289/devcove/releases/download/v26.0.0/Devcove_#{version}_aarch64.dmg",
       verified: "github.com/hailong289/devcove/"
